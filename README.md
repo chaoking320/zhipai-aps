@@ -17,6 +17,8 @@
 
 **[⚡ 在线免登录体验沙盘](https://aps.demo.shanyiai.site)** &nbsp;|&nbsp; **[📖 深度设计长文](https://shanyiai.site/article/zhipai-aps)** &nbsp;|&nbsp; **[🌐 作者站点](https://shanyiai.site/opensource)**
 
+**简体中文** | [English](README_EN.md)
+
 </div>
 
 ---
