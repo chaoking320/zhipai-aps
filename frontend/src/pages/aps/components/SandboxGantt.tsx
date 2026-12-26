@@ -108,7 +108,7 @@ export default function SandboxGantt({
         start: newStart.format('YYYY-MM-DDTHH:mm:ss'),
         end: newEnd.format('YYYY-MM-DDTHH:mm:ss'),
         delayed,
-        materialViolation,
+        materialViolation: matViolation,
         status: delayed ? 'delayed' : 'scheduled',
       };
     });
