@@ -8,6 +8,7 @@
 
 零数据库依赖 · 一行 Docker 10 秒跑起 · 纯 Java 低内存约束求解 · 单表 Excel 智能列名映射
 
+[![CI](https://github.com/chaoking320/zhipai-aps/actions/workflows/ci.yml/badge.svg)](https://github.com/chaoking320/zhipai-aps/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 [![Java](https://img.shields.io/badge/Java-17-orange.svg)](#)
 [![OptaPlanner](https://img.shields.io/badge/OptaPlanner-9.44%20Bavet-10b981.svg)](#)
