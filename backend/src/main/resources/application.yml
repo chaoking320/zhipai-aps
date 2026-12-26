@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: zhipai-aps
+
+logging:
+  level:
+    root: INFO
+    com.zhipai.aps: INFO
+    org.optaplanner: INFO
